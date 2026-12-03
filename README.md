@@ -1,42 +1,39 @@
-👋 Hi, I'm Jelena Lazić
-🎓 PhD Researcher in Artificial Intelligence 
-🎙️ Focus: Speech Processing, NLP, and Information-Theoretic Modeling
-📍 Belgrade, Serbia 💼 LinkedIn
+# Jelena Lazić
 
-🔬 Research Focus
-My research explores emotional speech modeling using surprisal theory and machine learning, combining:
+**PhD Candidate in Computer Science | Data Scientist**
 
-Transformer-based language models
-Signal processing and prosody analysis
-Information-theoretic approaches to speech
-I work with real-world datasets (10k+ utterances, 20+ hours of speech) and develop models that explain temporal variation in speech.
+I work at the intersection of language models, information theory, and applied artificial intelligence, combining academic research with industry experience in enterprise AI systems.
 
-📊 Publications
-📄 Influence of the Surprisal Power Adjustment on Spoken Word Duration in Emotional Speech in Serbian Computer Speech & Language (Elsevier, 2025)
-📄 Analysis of Emotional Speech in Serbian from a Surprisal Theory Perspective IEEE IcETRAN 2025
-📄 Quantification of Intimacy in Multilingual Tweets using Machine Learning Algorithms SemEval 2023
-📄 Sentiment Analysis using Optimal Transport loss function IEEE IcETRAN 2023
+---
 
-💼 Experience
-Doctoral Researcher — University of Belgrade
-Data Scientist — Delta Holding
-Research Fellow — Tohoku University (Japan)
-Research Fellow — Rice University (USA)
+### 🔬 Research Interests
 
-🛠️ Skills
-Machine Learning & Deep Learning
-Natural Language Processing (LLMs, RAG)
-Speech Processing & Signal Analysis
-Python (PyTorch, NumPy, Pandas, Librosa)
-Data Analysis & Research
+- Language model representations and interpretability
+- Information theory, surprisal and uncertainty
+- Cognitive modeling and computational linguistics
+- AI agents, evaluation and reliability
 
-🏆 Highlights
-📈 Improved model performance by up to 15% over baseline models
-🌍 International research experience (Japan, USA)
-🧠 Work spans NLP, speech, healthcare, and physics applications
+### 📄 Selected Research
 
-📫 Contact
-📧 lazic.jelenaa@gmail.com 
-💼 https://www.linkedin.com/in/lazzicjelena
+**[Surprisal Theory Analysis of Emotional Speech](https://github.com/lazicjelena/Surprisal-Theory-Analysis-of-Emotional-Speech)**
+Information-theoretic analysis of language models and emotional speech.
 
-⭐ Feel free to explore my work and connect!
+**[Information-Theoretic Duration Modeling](https://github.com/lazicjelena/info-theoretic-duration-tts)**
+Investigating the relationship between linguistic information and spoken-word duration.
+
+### 💼 Industry Experience
+
+**Data Scientist at Delta Holding**, working on enterprise RAG systems, agentic AI architectures, applied machine learning and AI governance.
+
+> Industry-related source code is not publicly available due to confidentiality requirements.
+
+### 🌍 International Research Experience
+
+- 🇺🇸 Rice University, USA
+- 🇯🇵 Research experience in Japan
+
+### 🔗 Publications & Links
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=90HmImcAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/XXXX-XXXX-XXXX-XXXX)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lazzicjelena)
