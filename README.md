@@ -24,13 +24,11 @@ Implemented dispatcher pattern for conflicting functions
 Centralized shared logic into utils/
 Converted project into a Python package (python -m)
 Added full documentation (docstrings + pipeline structure)
+
 📊 Publications
 📄 Influence of the Surprisal Power Adjustment on Spoken Word Duration in Emotional Speech in Serbian Computer Speech & Language (Elsevier, 2025)
-
 📄 Analysis of Emotional Speech in Serbian from a Surprisal Theory Perspective IEEE IcETRAN 2025
-
 📄 Quantification of Intimacy in Multilingual Tweets using Machine Learning Algorithms SemEval 2023
-
 📄 Sentiment Analysis using Optimal Transport loss function IEEE IcETRAN 2023
 
 💼 Experience
@@ -48,7 +46,9 @@ Data Analysis & Research
 📈 Improved model performance by up to 15% over baseline models
 🌍 International research experience (Japan, USA)
 🧠 Work spans NLP, speech, healthcare, and physics applications
+
 📫 Contact
-📧 lazic.jelenaa@gmail.com 💼 https://www.linkedin.com/in/lazzicjelena
+📧 lazic.jelenaa@gmail.com 
+💼 https://www.linkedin.com/in/lazzicjelena
 
 ⭐ Feel free to explore my work and connect!
