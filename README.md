@@ -1,6 +1,6 @@
 👋 Hi, I'm Jelena Lazić
-🎓 PhD Researcher in Artificial Intelligence 🎙️ Focus: Speech Processing, NLP, and Information-Theoretic Modeling
-
+🎓 PhD Researcher in Artificial Intelligence 
+🎙️ Focus: Speech Processing, NLP, and Information-Theoretic Modeling
 📍 Belgrade, Serbia 💼 LinkedIn
 
 🔬 Research Focus
